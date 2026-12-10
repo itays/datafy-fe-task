@@ -20,3 +20,7 @@ todos.json
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# supplied packet: keep the archive and interviewer-only notes out of git
+volume-review-packet.zip
+interviewer-notes.md
