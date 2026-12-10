@@ -21,7 +21,8 @@ export default defineConfig({
   webServer: {
     command: `bun run build && bun run preview --host 127.0.0.1 --port ${port} --strictPort`,
     url: baseURL,
-    reuseExistingServer: !isCI,
+    // Tests write to the in-memory store, so always start a fresh server.
+    reuseExistingServer: false,
     timeout: 120_000,
   },
 })
