@@ -24,3 +24,6 @@ todos.json
 # supplied packet: keep the archive and interviewer-only notes out of git
 volume-review-packet.zip
 interviewer-notes.md
+
+# verification runs (instances and evidence)
+/.verify/
